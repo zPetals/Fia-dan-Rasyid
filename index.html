@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a2b">
+<title>Rasyid & Selfia — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#101a2b;
+  --deep:#0a1220;
+  --blue:#263951;
+  --silver:#d8dce3;
+  --muted:#aeb9c8;
+  --gold:#c8b58b;
+  --cream:#f0eee9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--deep);color:var(--cream);
+  font-family:'DM Sans',sans-serif;overflow-x:hidden;
+}
+h1,h2,h3,.serif{
+  font-family:'Cormorant Garamond',serif;font-weight:500;
+}
+h2{font-size:clamp(2.5rem,9vw,4.5rem);line-height:1}
+p{line-height:1.9;color:var(--muted);font-size:.92rem}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+section{
+  position:relative;padding:100px 23px;
+  overflow:hidden;
+}
+.wrap{width:min(100%,760px);margin:auto;text-align:center}
+.eyebrow{
+  text-transform:uppercase;letter-spacing:4px;
+  font-size:.62rem;color:var(--gold);margin-bottom:22px;
+}
+.rule{width:55px;height:1px;background:var(--gold);margin:25px auto}
+.btn{
+  display:inline-block;padding:14px 25px;border:1px solid var(--gold);
+  color:var(--cream);background:transparent;letter-spacing:1.5px;
+  font-size:.7rem;text-transform:uppercase;cursor:pointer;
+  transition:.3s;
+}
+.btn:hover{background:var(--gold);color:var(--deep)}
+.small{font-size:.72rem;letter-spacing:1px}
+.bg-navy{background:var(--navy)}
+.bg-blue{background:linear-gradient(140deg,#344b63,#17263a 65%,#101a2b)}
+.bg-light{background:#dce1e6;color:#17263a}
+.bg-light p{color:#566474}
+.bg-light .eyebrow{color:#8b7650}
+.bg-charcoal{background:#171d27}
+.bg-photo{
+  background:linear-gradient(#0a1422d9,#0a1422ed),url('Cover.jpg') center/cover;
+}
+.ornament{
+  width:100px;height:1px;background:var(--gold);
+  margin:25px auto;opacity:.7;
+}
+.cover{
+  min-height:100svh;display:grid;place-items:center;
+  padding:30px 20px;
+  background:linear-gradient(#08111bd9,#101a2bf0),url('Cover.jpg') center/cover;
+}
+.cover-frame{
+  width:min(100%,520px);padding:55px 22px;
+  border:1px solid #c8b58b80;position:relative;
+}
+.cover-frame:before,.cover-frame:after{
+  content:"";position:absolute;width:35px;height:35px;
+  border-color:var(--gold);border-style:solid;
+}
+.cover-frame:before{top:9px;left:9px;border-width:1px 0 0 1px}
+.cover-frame:after{bottom:9px;right:9px;border-width:0 1px 1px 0}
+.cover-photo{
+  width:130px;height:160px;object-fit:cover;
+  border:1px solid #c8b58b;padding:5px;margin:24px auto;
+  display:block;
+}
+.cover h1{font-size:clamp(3.5rem,13vw,6rem);line-height:.85}
+.cover .date{letter-spacing:4px;font-size:.7rem;color:var(--gold)}
+.open-btn{margin-top:30px}
+.section-number{
+  font-family:'Cormorant Garamond';font-size:1rem;
+  color:var(--gold);letter-spacing:3px;margin-bottom:25px;
+}
+.intro-verse{font-family:'Cormorant Garamond';font-size:1.6rem;line-height:1.5}
+.couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:45px}
+.person{
+  padding:28px 14px;border:1px solid #b9c4d333;
+  background:#ffffff08;
+}
+.person h3{font-size:2rem;margin:15px 0}
+.person .amp{font-family:'Cormorant Garamond';font-size:2.5rem;color:var(--gold)}
+.quote{
+  font-family:'Cormorant Garamond';font-size:2rem;
+  line-height:1.35;color:var(--cream);max-width:570px;margin:auto;
+}
+.event-card{
+  margin:35px auto 0;padding:35px 20px;
+  border:1px solid #c8b58b80;max-width:500px;
+  background:#ffffff08;
+}
+.event-card .day{font-size:.72rem;letter-spacing:3px;color:var(--gold)}
+.event-card .big-date{font-size:4rem;line-height:1.1}
+.event-card .time{font-size:.85rem;letter-spacing:1px;margin:15px 0}
+.countdown{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:9px;margin:35px auto;max-width:500px;
+}
+.count-box{padding:18px 5px;background:#ffffff0d;border:1px solid #ffffff20}
+.count-box strong{font-family:'Cormorant Garamond';font-size:2.2rem;display:block}
+.count-box span{font-size:.55rem;letter-spacing:1px;color:var(--gold)}
+.gallery{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:35px;
+}
+.gallery img{
+  width:100%;height:230px;object-fit:cover;
+  filter:saturate(.8);transition:.4s;
+}
+.gallery img:first-child{height:300px}
+.gallery img:hover{filter:saturate(1);transform:scale(1.015)}
+.map-frame{width:100%;height:300px;border:0;margin:30px 0}
+.form-card{
+  max-width:540px;margin:35px auto 0;text-align:left;
+  padding:25px;background:#ffffff0b;border:1px solid #ffffff24;
+}
+.form-card label{display:block;font-size:.75rem;color:var(--silver);margin:17px 0 8px}
+.form-card input,.form-card select,.form-card textarea{
+  width:100%;padding:13px;background:#0d1726;color:white;
+  border:1px solid #ffffff35;border-radius:0;font:inherit;font-size:.85rem;
+}
+.form-card textarea{min-height:105px;resize:vertical}
+.form-card button{width:100%;margin-top:22px}
+.form-note{font-size:.72rem;margin-top:15px;text-align:center}
+.gift-card{
+  max-width:430px;margin:35px auto;padding:32px 20px;
+  border:1px solid #c8b58b80;background:#ffffff09;
+}
+.bank{font-size:2rem;letter-spacing:4px;color:var(--silver)}
+.account{font-size:1.5rem;letter-spacing:2px;margin:22px 0;color:white}
+.copy-btn{border:1px solid var(--gold);padding:10px 20px;background:transparent;color:white;cursor:pointer}
+.footer{padding:80px 20px;text-align:center;background:#080f19}
+.footer h2{font-size:3rem;margin:20px 0}
+.fade{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.fade.show{opacity:1;transform:translateY(0)}
+.envelope{
+  width:190px;height:125px;margin:28px auto;
+  background:#d9dce1;position:relative;cursor:pointer;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%);
+}
+.envelope:before{
+  content:"";position:absolute;inset:0;
+  background:#b6c0cb;clip-path:polygon(0 0,50% 58%,100% 0);
+}
+.envelope span{
+  position:absolute;z-index:2;top:45%;left:50%;
+  transform:translate(-50%,-50%);color:#182638;
+  font-family:'Cormorant Garamond';font-size:1.3rem;
+}
+.hidden-content{display:none}
+.hidden-content.visible{display:block}
+@media(max-width:430px){
+ section{padding:82px 19px}
+ .gallery img{height:190px}
+ .gallery img:first-child{height:250px}
+ .couple-grid{gap:10px}
+ .person{padding:24px 10px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1. COVER -->
+<section class="cover" id="home">
+ <div class="cover-frame fade show">
+  <div class="eyebrow">The Wedding Invitation</div>
+  <p class="small">THE WEDDING OF</p>
+  <img src="Cover.jpg" class="cover-photo" alt="Rasyid dan Selfia">
+  <h1>Rasyid <span style="color:var(--gold)">&</span><br>Selfia</h1>
+  <div class="ornament"></div>
+  <p class="date">24 JANUARY 2027</p>
+  <div class="envelope" onclick="openInvite()"><span>Open</span></div>
+  <button class="btn open-btn" onclick="openInvite()">Open Invitation</button>
+  <p class="small" style="margin-top:18px">You are cordially invited</p>
+ </div>
+</section>
+
+<main id="invitation" class="hidden-content">
+
+<!-- 2. GREETING -->
+<section class="bg-navy">
+ <div class="wrap fade">
+  <div class="section-number">01 — Bismillah</div>
+  <div class="intro-verse">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <div class="rule"></div>
+  <p>Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+  <p style="margin-top:25px">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara pernikahan putra-putri kami.</p>
+  <div class="rule"></div>
+  <p class="intro-verse">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri...”</p>
+  <p class="small" style="margin-top:15px">QS. Ar-Rum: 21</p>
+ </div>
+</section>
+
+<!-- 3. BRIDE AND GROOM -->
+<section class="bg-light">
+ <div class="wrap fade">
+  <div class="section-number">02 — The Couple</div>
+  <div class="eyebrow">Two souls, one journey</div>
+  <h2 style="color:#17263a">The Bride & Groom</h2>
+  <div class="couple-grid">
+   <div class="person">
+    <p class="small">THE GROOM</p>
+    <h3>Rasyid</h3>
+    <p>Rasyid Imam Ghani Damanik</p>
+    <div class="rule"></div>
+    <p>Putra dari</p>
+    <p>Q. Damanik<br>& Ika Wahyuningsih</p>
+   </div>
+   <div class="person">
+    <p class="small">THE BRIDE</p>
+    <h3>Selfia</h3>
+    <p>Selfia Ningsih</p>
+    <div class="rule"></div>
+    <p>Putri dari</p>
+    <p>Bahri<br>& Samsiah Hutagaol</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 4. ANNOUNCEMENT -->
+<section class="bg-photo">
+ <div class="wrap fade">
+  <div class="section-number">03 — A Celebration</div>
+  <div class="eyebrow">Together with our families</div>
+  <h2>A New Chapter<br>Begins</h2>
+  <div class="rule"></div>
+  <p class="quote">“A lifetime of little moments, shared with the person who makes them meaningful.”</p>
+  <div class="rule"></div>
+  <p>Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari bahagia kami.</p>
+ </div>
+</section>
+
+<!-- 5. RECEPTION -->
+<section class="bg-blue">
+ <div class="wrap fade">
+  <div class="section-number">04 — The Celebration</div>
+  <div class="eyebrow">Wedding Reception</div>
+  <h2>Save The Date</h2>
+  <div class="event-card">
+   <p class="day">SUNDAY</p>
+   <div class="big-date serif">24</div>
+   <p class="day">JANUARY 2027</p>
+   <div class="rule"></div>
+   <p class="time">09.00 WIB — SELESAI</p>
+   <h3 style="font-size:1.8rem">Kediaman Pengantin Pria</h3>
+   <p style="margin-top:12px">Jalan Jawa No. 55A, Kel. Bantan,<br>Kec. Siantar Barat, Pematangsiantar,<br>Sumatera Utara</p>
+  </div>
+ </div>
+</section>
+
+<!-- 6. COUNTDOWN -->
+<section class="bg-charcoal">
+ <div class="wrap fade">
+  <div class="section-number">05 — The Countdown</div>
+  <div class="eyebrow">Counting down to forever</div>
+  <h2>Until We Meet</h2>
+  <div class="countdown">
+   <div class="count-box"><strong id="days">00</strong><span>DAYS</span></div>
+   <div class="count-box"><strong id="hours">00</strong><span>HOURS</span></div>
+   <div class="count-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+   <div class="count-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+  </div>
+  <p>A special day, a beautiful beginning.</p>
+ </div>
+</section>
+
+<!-- 7. GALLERY -->
+<section class="bg-navy">
+ <div class="wrap fade">
+  <div class="section-number">06 — Our Gallery</div>
+  <div class="eyebrow">A glimpse of us</div>
+  <h2>Captured Moments</h2>
+  <div class="gallery">
+   <img src="Foto1.jpg" alt="Foto pasangan 1">
+   <img src="Foto2.jpg" alt="Foto pasangan 2">
+   <img src="Foto3.jpg" alt="Foto pasangan 3">
+   <img src="Foto4.jpg" alt="Foto pasangan 4">
+  </div>
+ </div>
+</section>
+
+<!-- 8. LOCATION -->
+<section class="bg-light">
+ <div class="wrap fade">
+  <div class="section-number">07 — The Location</div>
+  <div class="eyebrow">Find your way to us</div>
+  <h2 style="color:#17263a">Join Our Day</h2>
+  <p style="margin-top:20px">Kediaman Pengantin Pria</p>
+  <p>Jalan Jawa No. 55A, Kel. Bantan,<br>Kec. Siantar Barat, Pematangsiantar,<br>Sumatera Utara</p>
+  <iframe class="map-frame" title="Lokasi acara" loading="lazy"
+   src="https://www.google.com/maps?q=Jalan%20Jawa%20No.%2055A%2C%20Bantan%2C%20Siantar%20Barat%2C%20Pematangsiantar&output=embed"></iframe>
+  <a class="btn" style="color:#17263a" target="_blank" rel="noopener" href="https://maps.app.goo.gl/gwXqthEL8Rf7BUnX8">Open Google Maps</a>
+ </div>
+</section>
+
+<!-- 9. RSVP -->
+<section class="bg-blue">
+ <div class="wrap fade">
+  <div class="section-number">08 — RSVP & Guestbook</div>
+  <div class="eyebrow">Kindly respond</div>
+  <h2>Will You Join Us?</h2>
+  <p style="margin-top:18px">Kehadiran dan doa restu Anda merupakan kebahagiaan bagi kami.</p>
+  <form class="form-card" id="rsvpForm">
+   <label for="nama">Nama Tamu</label>
+   <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required maxlength="100">
+
+   <label for="kehadiran">Konfirmasi Kehadiran</label>
+   <select id="kehadiran" name="kehadiran" required>
+    <option value="">Pilih konfirmasi</option>
+    <option value="Hadir">Hadir</option>
+    <option value="Tidak Hadir">Tidak Hadir</option>
+   </select>
+
+   <label for="jumlah">Jumlah Tamu (termasuk Anda)</label>
+   <input id="jumlah" name="jumlah" type="number" min="1" max="20" value="1" required>
+
+   <label for="ucapan">Ucapan & Doa</label>
+   <textarea id="ucapan" name="ucapan" placeholder="Tuliskan doa dan ucapan terbaik..." maxlength="1000"></textarea>
+
+   <button class="btn" type="submit" id="submitBtn">Send RSVP</button>
+   <p class="form-note" id="formStatus" aria-live="polite">Terima kasih telah meluangkan waktu untuk mengisi konfirmasi.</p>
+  </form>
+ </div>
+</section>
+
+<!-- 10. DIGITAL GIFT -->
+<section class="bg-photo">
+ <div class="wrap fade">
+  <div class="section-number">09 — Wedding Gift</div>
+  <div class="eyebrow">A little token of love</div>
+  <h2>Digital Gift</h2>
+  <p style="margin-top:18px">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila ingin berbagi tanda kasih, dapat melalui:</p>
+  <div class="gift-card">
+   <div class="bank">BCA</div>
+   <div class="rule"></div>
+   <p>ACCOUNT NUMBER</p>
+   <div class="account" id="accountNumber">8645343090</div>
+   <p>Rasyid Imam Ghani Damanik</p>
+   <button class="copy-btn" onclick="copyAccount()">COPY ACCOUNT NUMBER</button>
+   <p id="copyStatus" class="small" style="margin-top:12px"></p>
+  </div>
+ </div>
+</section>
+
+<!-- 11. CLOSING -->
+<footer class="footer">
+ <div class="wrap fade">
+  <div class="eyebrow">With love and gratitude</div>
+  <h2>Rasyid <span style="color:var(--gold)">&</span> Selfia</h2>
+  <div class="rule"></div>
+  <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <p style="margin-top:22px">Atas kehadiran dan doa restunya, kami ucapkan terima kasih.</p>
+  <div class="rule"></div>
+  <p>Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+  <p class="small" style="margin-top:35px;color:var(--gold)">RASYID & SELFIA · 24.01.2027</p>
+ </div>
+</footer>
+
+</main>
+
+<audio id="weddingMusic" src="Tulang%20dan%20Nadi.mp3" loop preload="none"></audio>
+
+<script>
+const RSVP_URL = "https://script.google.com/macros/s/AKfycbwy6dEpD8KoFcsNETLDqspFJ1vW5nAg0_zDyCVCndjbKt6lNTHpHPSZayKa0lPtsznZ/exec";
+
+function openInvite(){
+ document.getElementById('invitation').classList.add('visible');
+ document.getElementById('invitation').scrollIntoView({behavior:'smooth'});
+ const music=document.getElementById('weddingMusic');
+ music.play().catch(()=>{});
+}
+
+const weddingDate=new Date('2027-01-24T09:00:00+07:00').getTime();
+function updateCountdown(){
+ const diff=weddingDate-Date.now();
+ if(diff<=0){
+  ['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00');
+  return;
+ }
+ document.getElementById('days').textContent=Math.floor(diff/86400000);
+ document.getElementById('hours').textContent=Math.floor(diff%86400000/3600000);
+ document.getElementById('minutes').textContent=Math.floor(diff%3600000/60000);
+ document.getElementById('seconds').textContent=Math.floor(diff%60000/1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll('.fade:not(.show)').forEach(el=>observer.observe(el));
+
+const attendance=document.getElementById('kehadiran');
+const guestCount=document.getElementById('jumlah');
+attendance.addEventListener('change',()=>{
+ if(attendance.value==='Tidak Hadir'){
+  guestCount.value=0;
+  guestCount.min=0;
+ }else{
+  guestCount.value=1;
+  guestCount.min=1;
+ }
+});
+
+document.getElementById('rsvpForm').addEventListener('submit',async function(e){
+ e.preventDefault();
+ const button=document.getElementById('submitBtn');
+ const status=document.getElementById('formStatus');
+ const hadir=attendance.value;
+ const jumlah=Number(guestCount.value);
+
+ if(!document.getElementById('nama').value.trim()){
+  status.textContent='Nama tamu wajib diisi.';
+  return;
+ }
+ if(hadir==='Hadir' && (!Number.isInteger(jumlah)||jumlah<1||jumlah>20)){
+  status.textContent='Jumlah tamu harus antara 1 sampai 20.';
+  return;
+ }
+ if(hadir==='Tidak Hadir' && jumlah!==0){
+  status.textContent='Jumlah tamu untuk konfirmasi tidak hadir harus 0.';
+  return;
+ }
+
+ const data={
+  nama:document.getElementById('nama').value.trim(),
+  kehadiran:hadir,
+  jumlahTamu:jumlah,
+  ucapan:document.getElementById('ucapan').value.trim()
+ };
+
+ button.disabled=true;
+ button.textContent='SENDING...';
+ status.textContent='Mengirim konfirmasi...';
+
+ try{
+  await fetch(RSVP_URL,{
+   method:'POST',
+   mode:'no-cors',
+   headers:{'Content-Type':'text/plain;charset=utf-8'},
+   body:JSON.stringify(data)
+  });
+  status.textContent='Permintaan RSVP telah dikirim. Terima kasih atas konfirmasi dan doa Anda.';
+  this.reset();
+  guestCount.value=1;
+  guestCount.min=1;
+ }catch(error){
+  status.textContent='Pengiriman belum dapat dipastikan. Silakan coba kembali.';
+ }finally{
+  button.disabled=false;
+  button.textContent='SEND RSVP';
+ }
+});
+
+function copyAccount(){
+ const number=document.getElementById('accountNumber').textContent;
+ const status=document.getElementById('copyStatus');
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(number).then(()=>{
+   status.textContent='Nomor rekening berhasil disalin.';
+  }).catch(()=>{status.textContent='Silakan salin nomor rekening secara manual.';});
+ }else{
+  status.textContent='Silakan salin nomor rekening secara manual: '+number;
+ }
+}
+</script>
+</body>
+  </html>
+  
