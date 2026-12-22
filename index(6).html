@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c30">
+<title>Rasyid &amp; Selfia — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101c30;--deep:#091321;--navylight:#1b2d47;--gold:#c9aa70;--goldlight:#e8d4a9;--ivory:#f5f0e7;--white:#fffdf8;--muted:#c5c0b5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ivory);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+section{position:relative;min-height:100vh;padding:100px 8%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.section-inner{width:100%;max-width:1050px;margin:auto;position:relative;z-index:2}
+.navy-bg{background:radial-gradient(ellipse at 15% 15%,rgba(201,170,112,.12),transparent 40%),radial-gradient(ellipse at 85% 85%,rgba(46,71,105,.35),transparent 45%),linear-gradient(145deg,#172941,#091321 75%)}
+.photo-bg{background-size:cover;background-position:center;background-repeat:no-repeat}
+.photo-bg:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,15,27,.62),rgba(7,15,27,.78));z-index:1}
+.eyebrow{color:var(--goldlight);font-size:10px;letter-spacing:5px;text-transform:uppercase;margin-bottom:22px;text-align:center}
+.section-title{font-family:"Bodoni Moda",serif;font-size:clamp(38px,7vw,65px);font-weight:400;line-height:1.1;text-align:center;color:var(--white)}
+.gold-line{width:55px;height:1px;background:var(--gold);margin:25px auto}
+.section-text{color:var(--muted);font-size:13px;line-height:2;text-align:center;max-width:650px;margin:0 auto}
+.reveal{opacity:1;visibility:visible;transform:none}
+body.reveal-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+body.reveal-ready .reveal.visible{opacity:1;transform:translateY(0)}
+.delay-1{transition-delay:.12s!important}.delay-2{transition-delay:.24s!important}.delay-3{transition-delay:.36s!important}.delay-4{transition-delay:.48s!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}body.reveal-ready .reveal{opacity:1;transform:none}}
+/* COVER */
+.cover{min-height:100svh;padding:45px 7%;text-align:center;background:linear-gradient(rgba(7,15,27,.48),rgba(7,15,27,.78)),url("cover.jpg") center/cover no-repeat}
+.cover-content{width:100%;max-width:850px;position:relative;z-index:2}
+.cover-top{color:var(--goldlight);font-size:10px;letter-spacing:5px;margin-bottom:30px}
+.cover-arch{width:min(230px,65vw);height:300px;margin:0 auto 30px;border:1px solid rgba(232,212,169,.8);border-radius:120px 120px 8px 8px;padding:7px;overflow:hidden;background:rgba(255,255,255,.08)}
+.cover-arch img{width:100%;height:100%;object-fit:cover;border-radius:115px 115px 4px 4px}
+.cover-small{font-size:10px;letter-spacing:4px;margin-bottom:18px}
+.cover h1{font-family:"Bodoni Moda",serif;font-size:clamp(42px,9vw,82px);font-weight:600;font-style:italic;line-height:1.05;color:var(--white)}
+.cover-date{color:var(--goldlight);font-size:12px;letter-spacing:4px;margin-top:25px}
+.guest-box{margin:38px auto 0}.guest-box p{font-size:11px;color:var(--muted);letter-spacing:2px;margin-bottom:8px}
+.guest-name{font-family:"Cormorant Garamond",serif;font-size:27px;color:var(--white);margin-bottom:20px}
+.open-btn,.location-btn{display:inline-block;border:1px solid var(--gold);color:var(--goldlight);background:rgba(9,19,33,.55);padding:13px 30px;font-size:10px;letter-spacing:3px;text-transform:uppercase;cursor:pointer;transition:.3s}
+.open-btn:hover,.location-btn:hover{background:var(--gold);color:var(--deep)}
+/* BISMILLAH */
+.bismillah{text-align:center}.arabic{font-size:clamp(30px,6vw,48px);color:var(--goldlight);line-height:1.8;margin-bottom:35px}
+.translation{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--white);line-height:1.7;max-width:700px;margin:auto}
+.source{color:var(--gold);font-size:10px;letter-spacing:3px;margin-top:25px;text-transform:uppercase}
+/* COUPLE */
+.couple{background:linear-gradient(rgba(8,17,30,.72),rgba(8,17,30,.82)),url("cover3.jpg") center/cover no-repeat;text-align:center}
+.couple-intro{color:var(--muted);max-width:620px;margin:20px auto 45px;font-size:13px;line-height:2}
+.couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.person{text-align:center}.person h3{font-family:"Bodoni Moda",serif;font-size:clamp(23px,4vw,36px);font-weight:500;line-height:1.35;color:var(--white)}
+.degree{font-family:"DM Sans",sans-serif;font-size:11px;font-weight:400;color:var(--white)}
+.parents{color:var(--muted);font-size:12px;line-height:1.9;margin-top:15px}
+/* INTRO */
+.celebration-intro{background:linear-gradient(rgba(8,17,30,.72),rgba(8,17,30,.83)),url("cover.jpg") center/cover no-repeat;text-align:center}
+.celebration-quote{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,4vw,34px);color:var(--white);line-height:1.7;max-width:750px;margin:30px auto;font-style:italic}
+.celebration-sign{color:var(--goldlight);font-size:10px;letter-spacing:4px;text-transform:uppercase}
+/* EVENT */
+.event-card,.location-card{max-width:570px;margin:40px auto 0;padding:38px 25px;text-align:center;border:1px solid rgba(201,170,112,.55);background:rgba(9,19,33,.72);backdrop-filter:blur(8px)}
+.event-card h3{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:500;color:var(--white)}
+.event-date{font-family:"Bodoni Moda",serif;font-size:27px;color:var(--goldlight);margin:8px 0}
+.event-detail{color:var(--white);font-size:13px;line-height:2}.event-address{color:var(--muted);font-size:12px;line-height:1.9;margin-top:15px}
+/* COUNTDOWN */
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;max-width:650px;margin:45px auto 0}
+.count-box{padding:25px 8px;border:1px solid rgba(232,212,169,.55);background:rgba(9,19,33,.55);text-align:center}
+.count-box span{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(27px,6vw,45px);color:var(--goldlight)}
+.count-box small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-top:8px}
+.countdown-note{text-align:center;color:var(--goldlight);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic;margin-top:30px}
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:45px}
+.gallery-item{height:clamp(190px,32vw,330px);padding:5px;border:1px solid rgba(201,170,112,.65);background:rgba(201,170,112,.08);overflow:hidden}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.gallery-item:hover img{transform:scale(1.05)}
+/* LOCATION */
+.location-icon{color:var(--gold);font-size:28px;margin-bottom:15px}
+.location-card h3{font-family:"Cormorant Garamond",serif;font-size:29px;font-weight:500;margin-bottom:15px}
+.location-card p{color:var(--muted);font-size:12px;line-height:2}
+/* RSVP */
+.rsvp-form{max-width:570px;margin:40px auto;padding:30px;border:1px solid rgba(201,170,112,.55);background:rgba(9,19,33,.72)}
+.rsvp-form label{display:block;color:var(--goldlight);font-size:10px;letter-spacing:2px;text-transform:uppercase;margin:18px 0 9px}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea{width:100%;padding:13px;border:1px solid rgba(232,212,169,.35);background:rgba(255,255,255,.06);color:var(--white);outline:none;font-size:12px;border-radius:0}
+.rsvp-form select option{background:var(--navy);color:white}.rsvp-form textarea{min-height:95px;resize:vertical}
+.submit-btn,.copy-btn{display:block;width:100%;margin-top:25px;padding:14px;background:var(--gold);color:var(--deep);border:1px solid var(--gold);font-size:10px;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+.submit-btn:disabled{opacity:.6}.form-status,.copy-status{color:var(--goldlight);font-size:12px;text-align:center;margin-top:15px}
+.guestbook{max-width:570px;margin:55px auto 0;text-align:center}.guestbook h3{font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:500}
+.guestbook-intro{font-size:12px;color:var(--muted);margin:10px 0 25px}
+.guestbook-entry{text-align:left;padding:18px;margin-bottom:12px;border-left:1px solid var(--gold);background:rgba(255,255,255,.05)}
+.guestbook-entry strong{font-family:"Cormorant Garamond",serif;font-size:19px;color:var(--goldlight)}
+.guestbook-entry p{font-size:12px;line-height:1.8;color:var(--muted);margin-top:5px}
+/* GIFT & CLOSING */
+.gift-card{max-width:480px;margin:40px auto 0;padding:40px 25px;text-align:center;border:1px solid rgba(201,170,112,.65);background:radial-gradient(ellipse at top,rgba(201,170,112,.13),transparent 60%),linear-gradient(145deg,#1b2d47,#091321)}
+.gift-decoration{font-size:25px;color:var(--gold);margin-bottom:22px}.bank-name{font-size:11px;letter-spacing:4px;color:var(--goldlight)}
+.account-number{font-family:"Bodoni Moda",serif;font-size:clamp(27px,6vw,38px);letter-spacing:2px;color:var(--white);margin:22px 0 12px}
+.account-holder{color:var(--muted);font-size:12px}
+.closing{min-height:90vh;text-align:center}.closing-message{max-width:600px;margin:30px auto;color:var(--muted);font-size:13px;line-height:2.1}
+.closing-thanks{font-family:"Cormorant Garamond",serif;font-size:30px;font-style:italic;color:var(--goldlight);margin-top:40px}
+.closing-names{font-family:"Bodoni Moda",serif;font-size:clamp(35px,7vw,60px);color:var(--white);margin-top:15px}
+.closing-names span{color:var(--gold);font-style:italic}.closing-date{color:var(--goldlight);font-size:10px;letter-spacing:5px;margin-top:20px}
+.top-btn{position:fixed;right:20px;bottom:22px;width:42px;height:42px;border:1px solid var(--gold);background:rgba(9,19,33,.9);color:var(--goldlight);font-size:22px;z-index:99;cursor:pointer;opacity:0;visibility:hidden;transition:.3s}
+.top-btn.show{opacity:1;visibility:visible}
+@media(max-width:650px){section{padding:85px 7%}.cover-arch{height:260px}.couple-grid{grid-template-columns:1fr;gap:30px}.gallery-grid{gap:10px}.gallery-item{height:210px}.countdown-grid{gap:7px}.count-box{padding:20px 4px}.rsvp-form{padding:22px}}
+</style>
+</head>
+<body>
+<section class="cover" id="cover">
+ <div class="cover-content">
+  <div class="cover-top reveal">THE BEGINNING OF FOREVER</div>
+  <div class="cover-arch reveal delay-1"><img src="cover5.jpg" alt="Rasyid and Selfia"></div>
+  <p class="cover-small reveal delay-2">The Wedding of</p>
+  <h1 class="reveal delay-3">Rasyid &amp; Selfia</h1>
+  <p class="cover-date reveal delay-4">24 . 01 . 2027</p>
+  <div class="guest-box reveal delay-4">
+   <p>DEAR</p><div class="guest-name" id="guestName">Our Beloved Guest</div>
+   <button class="open-btn" onclick="openInvitation()">Open Invitation</button>
+  </div>
+ </div>
+</section>
+
+<section class="bismillah navy-bg" id="bismillah"><div class="section-inner">
+ <p class="eyebrow reveal">01 — A Blessed Beginning</p><h2 class="section-title reveal delay-1">Bismillahirrahmanirrahim</h2><div class="gold-line reveal delay-2"></div>
+ <div class="arabic reveal delay-2">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+ <p class="translation reveal delay-3">Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang.</p>
+ <p class="source reveal delay-4">In the name of Allah, the Most Gracious, the Most Merciful</p>
+</div></section>
+
+<section class="couple" id="couple"><div class="section-inner">
+ <p class="eyebrow reveal">02 — The Couple</p><h2 class="section-title reveal delay-1">Two Souls, One Story</h2><div class="gold-line reveal delay-2"></div>
+ <p class="couple-intro reveal delay-2">At the perfect time, in the most beautiful way, two hearts are brought together to begin a new chapter. With gratitude and love, we invite you to celebrate the union of:</p>
+ <div class="couple-grid">
+  <div class="person reveal delay-3"><h3>Rasyid Imam Ghani Damanik, <span class="degree">S.Kom</span></h3><p class="parents">Putra dari<br>Bapak Q. Damanik<br>&amp; Ibu Ika Wahyuningsih</p></div>
+  <div class="person reveal delay-4"><h3>Selfia Ningsih, <span class="degree">S.Kom</span></h3><p class="parents">Putri dari<br>Bapak Bahri<br>&amp; Ibu Samsiah Hutagaol</p></div>
+ </div>
+</div></section>
+
+<section class="celebration-intro" id="celebration-intro"><div class="section-inner">
+ <p class="eyebrow reveal">03 — A Celebration</p><h2 class="section-title reveal delay-1">A New Chapter Begins</h2><div class="gold-line reveal delay-2"></div>
+ <p class="celebration-quote reveal delay-3">“Two hearts, one promise, and a lifetime of beautiful moments waiting to unfold.”</p>
+ <p class="section-text reveal delay-4">Dengan penuh rasa syukur, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari bahagia kami.</p>
+ <div class="gold-line reveal delay-4"></div><p class="celebration-sign reveal delay-4">With love, Rasyid &amp; Selfia</p>
+</div></section>
+
+<section class="photo-bg" id="the-celebration" style="background-image:url('Foto6.jpg')"><div class="section-inner">
+ <p class="eyebrow reveal">04 — The Celebration</p><h2 class="section-title reveal delay-1">Save the Date</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">A day filled with love, happiness, and meaningful moments. It would mean so much to have you with us.</p>
+ <div class="event-card reveal delay-3"><p class="eyebrow">WEDDING RECEPTION</p><h3>Sunday</h3><div class="event-date">24 January 2027</div><div class="gold-line"></div>
+  <p class="event-detail">09:00 WIB — Until Finished</p><p class="event-detail">Kediaman Pengantin Pria</p>
+  <p class="event-address">Jalan Jawa No. 55A, Kel. Bantan,<br>Kec. Siantar Barat, Pematangsiantar,<br>Sumatera Utara</p>
+ </div>
+</div></section>
+
+<section class="photo-bg" id="countdown" style="background-image:url('Foto7.jpg')"><div class="section-inner">
+ <p class="eyebrow reveal">05 — The Countdown</p><h2 class="section-title reveal delay-1">Counting the Moments</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">The day we have been waiting for is getting closer. Let the countdown begin.</p>
+ <div class="countdown-grid reveal delay-3">
+  <div class="count-box"><span id="days">00</span><small>Days</small></div><div class="count-box"><span id="hours">00</span><small>Hours</small></div><div class="count-box"><span id="minutes">00</span><small>Minutes</small></div><div class="count-box"><span id="seconds">00</span><small>Seconds</small></div>
+ </div><p class="countdown-note reveal delay-4">Until our special day</p>
+</div></section>
+
+<section class="navy-bg" id="gallery"><div class="section-inner">
+ <p class="eyebrow reveal">06 — Our Gallery</p><h2 class="section-title reveal delay-1">Captured Moments</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">A glimpse of the moments we hold dear, and the memories that make this journey special.</p>
+ <div class="gallery-grid">
+  <div class="gallery-item reveal delay-1"><img src="Foto1.jpg" alt="Wedding gallery photo 1"></div>
+  <div class="gallery-item reveal delay-2"><img src="Foto2.jpg" alt="Wedding gallery photo 2"></div>
+  <div class="gallery-item reveal delay-3"><img src="Foto3.jpg" alt="Wedding gallery photo 3"></div>
+  <div class="gallery-item reveal delay-4"><img src="Foto4.jpg" alt="Wedding gallery photo 4"></div>
+ </div>
+</div></section>
+
+<section class="navy-bg" id="location"><div class="section-inner">
+ <p class="eyebrow reveal">07 — The Location</p><h2 class="section-title reveal delay-1">Find Your Way</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">We would be delighted to welcome you. Please find the location of our celebration below.</p>
+ <div class="location-card reveal delay-3"><div class="location-icon">✦</div><h3>Kediaman Pengantin Pria</h3>
+  <p>Jalan Jawa No. 55A, Kel. Bantan,<br>Kec. Siantar Barat, Pematangsiantar,<br>Sumatera Utara</p>
+  <a class="location-btn" href="https://maps.app.goo.gl/gwXqthEL8Rf7BUnX8" target="_blank" rel="noopener">Open Google Maps</a>
+ </div>
+</div></section>
+
+<section class="photo-bg" id="rsvp" style="background-image:url('Foto8.jpg')"><div class="section-inner">
+ <p class="eyebrow reveal">08 — RSVP</p><h2 class="section-title reveal delay-1">Be Our Guest</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">Your presence would make our day even more meaningful. Kindly confirm your attendance below.</p>
+ <form class="rsvp-form reveal delay-3" id="rsvpForm">
+  <label for="rsvpName">Your Name</label><input type="text" id="rsvpName" name="nama" placeholder="Enter your name" required>
+  <label for="rsvpAttendance">Will you attend?</label><select id="rsvpAttendance" name="kehadiran" required><option value="">Choose your response</option><option value="Hadir">Joyfully Accept</option><option value="Tidak Hadir">Regretfully Decline</option></select>
+  <label for="rsvpCount">Number of Guests</label><select id="rsvpCount" name="jumlah" required><option value="1">1 Person</option><option value="2">2 Persons</option><option value="3">3 Persons</option><option value="4">4 Persons</option></select>
+  <label for="rsvpMessage">A Little Message (Optional)</label><textarea id="rsvpMessage" name="pesan" placeholder="Write your wishes here..."></textarea>
+  <button type="submit" class="submit-btn" id="rsvpSubmit">Send RSVP</button><p id="rsvpStatus" class="form-status" aria-live="polite"></p>
+ </form>
+ <div class="guestbook reveal delay-4"><h3>Words of Love</h3><p class="guestbook-intro">Leave a little wish for the happy couple.</p><div id="guestbookEntries">Guestbook wishes will appear here.</div></div>
+</div></section>
+
+<section class="navy-bg" id="gift"><div class="section-inner">
+ <p class="eyebrow reveal">09 — Wedding Gift</p><h2 class="section-title reveal delay-1">A Token of Love</h2><div class="gold-line reveal delay-2"></div>
+ <p class="section-text reveal delay-2">Your presence and prayers are the greatest gifts. For those who wish to send a token of love, we have prepared the details below.</p>
+ <div class="gift-card reveal delay-3"><div class="gift-decoration">✦</div><p class="bank-name">BANK CENTRAL ASIA</p><div class="account-number" id="accountNumber">8645343090</div><p class="account-holder">Rasyid Imam Ghani Damanik</p><button class="copy-btn" onclick="copyAccount()">Copy Account Number</button><p id="copyStatus" class="copy-status" aria-live="polite"></p></div>
+</div></section>
+
+<section class="navy-bg closing" id="closing"><div class="section-inner">
+ <p class="eyebrow reveal">10 — With Love and Gratitude</p><h2 class="section-title reveal delay-1">Until We Meet</h2><div class="gold-line reveal delay-2"></div>
+ <p class="closing-message reveal delay-3">It would be our greatest happiness to have you celebrate this special day with us. Thank you for your love, prayers, and kindness.</p>
+ <p class="closing-thanks reveal delay-3">Thank You</p><div class="closing-names reveal delay-4">Rasyid <span>&amp;</span> Selfia</div><p class="closing-date reveal delay-4">24 JANUARY 2027</p>
+</div></section>
+
+<audio id="weddingMusic" loop preload="none"><source src="Tulang%20dan%20Nadi.mp3" type="audio/mpeg"></audio>
+<button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+const params=new URLSearchParams(window.location.search);
+const guest=params.get("to");
+if(guest){
+ const safeGuest=guest.replace(/[<>]/g,"");
+ document.getElementById("guestName").textContent=safeGuest;
+ document.getElementById("rsvpName").value=safeGuest;
+}
+function openInvitation(){
+ const music=document.getElementById("weddingMusic");
+ music.play().catch(()=>{});
+ document.getElementById("bismillah").scrollIntoView({behavior:"smooth"});
+}
+const weddingDate=new Date("2027-01-24T09:00:00+07:00").getTime();
+function updateCountdown(){
+ const distance=weddingDate-Date.now();
+ const values=distance<=0?[0,0,0,0]:[
+  Math.floor(distance/86400000),
+  Math.floor(distance/3600000)%24,
+  Math.floor(distance/60000)%60,
+  Math.floor(distance/1000)%60
+ ];
+ ["days","hours","minutes","seconds"].forEach((id,i)=>{
+  document.getElementById(id).textContent=String(values[i]).padStart(2,"0");
+ });
+}
+updateCountdown();setInterval(updateCountdown,1000);
+function copyAccount(){
+ const value="8645343090",status=document.getElementById("copyStatus");
+ if(navigator.clipboard&&window.isSecureContext){
+  navigator.clipboard.writeText(value).then(()=>status.textContent="Account number copied.").catch(()=>fallbackCopy(value,status));
+ }else fallbackCopy(value,status);
+}
+function fallbackCopy(value,status){
+ const field=document.createElement("textarea");field.value=value;document.body.appendChild(field);field.select();
+ try{document.execCommand("copy");status.textContent="Account number copied.";}catch(e){status.textContent="Please copy manually: "+value;}
+ field.remove();
+}
+const RSVP_ENDPOINT="https://script.google.com/macros/s/AKfycbwy6dEpD8KoFcsNETLDqspFJ1vW5nAg0_zDyCVCndjbKt6lNTHpHPSZayKa0lPtsznZ/exec";
+document.getElementById("rsvpForm").addEventListener("submit",async function(event){
+ event.preventDefault();const button=document.getElementById("rsvpSubmit"),status=document.getElementById("rsvpStatus");
+ button.disabled=true;button.textContent="Sending...";status.textContent="";
+ const data={nama:document.getElementById("rsvpName").value.trim(),kehadiran:document.getElementById("rsvpAttendance").value,jumlah:document.getElementById("rsvpCount").value,pesan:document.getElementById("rsvpMessage").value.trim()};
+ try{
+  await fetch(RSVP_ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});
+  status.textContent="Thank you. Your response has been submitted.";this.reset();
+ }catch(error){status.textContent="Unable to submit. Please try again.";}
+ button.disabled=false;button.textContent="Send RSVP";
+});
+function loadGuestbook(){
+ const container=document.getElementById("guestbookEntries");
+ const callbackName="guestbookCallback_"+Date.now();
+ window[callbackName]=function(data){
+  container.innerHTML="";
+  const entries=Array.isArray(data)?data:(data&&Array.isArray(data.entries)?data.entries:[]);
+  if(!entries.length){container.textContent="Be the first to leave a wish.";delete window[callbackName];return;}
+  entries.slice(-8).reverse().forEach(entry=>{
+   const item=document.createElement("div");item.className="guestbook-entry";
+   const name=document.createElement("strong");name.textContent=entry.nama||entry.name||"Guest";
+   const message=document.createElement("p");message.textContent=entry.pesan||entry.message||"";
+   item.append(name,message);container.appendChild(item);
+  });
+  delete window[callbackName];
+ };
+ const script=document.createElement("script");script.src=RSVP_ENDPOINT+"?callback="+callbackName+"&mode=guestbook";
+ script.onerror=()=>{container.textContent="Guestbook is currently unavailable.";delete window[callbackName];};
+ document.body.appendChild(script);
+}
+loadGuestbook();
+if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ const items=document.querySelectorAll(".reveal");
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting)entry.target.classList.add("visible");
+   else entry.target.classList.remove("visible");
+  });
+ },{threshold:0.12,rootMargin:"0px 0px -35px 0px"});
+ document.body.classList.add("reveal-ready");
+ items.forEach(item=>observer.observe(item));
+}
+const topButton=document.getElementById("topBtn");
+window.addEventListener("scroll",()=>topButton.classList.toggle("show",window.scrollY>500));
+</script>
+</body>
+</html>
