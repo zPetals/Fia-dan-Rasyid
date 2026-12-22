@@ -5,700 +5,405 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101c30">
+
 <title>Rasyid & Selfia — Wedding Invitation</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-/* EMERGENCY VISIBILITY FIX */
-html body section .reveal {
-  opacity: 1 !important;
-  visibility: visible !important;
-  transform: none !important;
-  display: block;
-}
-
-#cover .cover-content,
-#cover .arch-frame,
-#cover .cover-names,
-#cover .cover-amp,
-#cover .cover-date,
-#cover .open-btn {
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-  
 <style>
 :root {
-  --navy:#101c30;
-  --gold:#d6bd91;
-  --white:#fffdf8;
-  --muted:#c9c4bb;
-  --display:"Bodoni Moda",serif;
-  --serif:"Cormorant Garamond",serif;
-  --sans:"DM Sans",sans-serif;
+  --navy: #101c30;
+  --navy-deep: #091321;
+  --navy-light: #1b2d47;
+  --gold: #c9aa70;
+  --gold-light: #e8d4a9;
+  --ivory: #f5f0e7;
+  --white: #fffdf8;
+  --muted: #c5c0b5;
 }
 
-* { box-sizing:border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 html {
-  scroll-behavior:smooth;
-  scroll-padding-top:15px;
+  scroll-behavior: smooth;
 }
 
 body {
-  margin:0;
-  background:var(--navy);
-  color:var(--white);
-  font-family:var(--sans);
-  overflow-x:hidden;
+  background: var(--navy-deep);
+  color: var(--ivory);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
 }
 
-button,input,select,textarea { font:inherit; }
-button { cursor:pointer; }
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
 
 section {
-  position:relative;
-  min-height:100svh;
-  padding:95px 22px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
+  position: relative;
+  min-height: 100vh;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
 .section-inner {
-  position:relative;
-  z-index:2;
-  width:min(100%,720px);
-  margin:auto;
-  text-align:center;
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
 }
 
-.eyebrow {
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:4px;
-  text-transform:uppercase;
-  margin-bottom:21px;
-}
-
-.section-title {
-  font-family:var(--display);
-  font-size:clamp(37px,9vw,62px);
-  font-weight:500;
-  line-height:1.12;
-  letter-spacing:-.8px;
-  margin:0 0 24px;
-}
-
-.body-copy {
-  color:rgba(255,253,248,.8);
-  font-size:12px;
-  font-weight:300;
-  line-height:2;
-  letter-spacing:.15px;
-}
-
-.rule {
-  width:48px;
-  height:1px;
-  margin:24px auto;
-  background:var(--gold);
-}
-
-.gold-line {
-  width:58px;
-  height:1px;
-  background:var(--gold);
-  margin:20px auto;
+.navy-bg {
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(201,170,112,.12), transparent 40%),
+    radial-gradient(ellipse at 85% 85%, rgba(46,71,105,.35), transparent 45%),
+    linear-gradient(145deg, #172941, #091321 75%);
 }
 
 .photo-bg {
-  background-size:cover;
-  background-position:center;
-  background-repeat:no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .photo-bg::before {
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:1;
-  background:linear-gradient(
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
     180deg,
-    rgba(8,16,29,.48),
-    rgba(8,16,29,.78)
+    rgba(7,15,27,.68),
+    rgba(7,15,27,.76)
   );
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(38px, 7vw, 65px);
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+  color: var(--white);
+}
+
+.gold-line {
+  width: 55px;
+  height: 1px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.section-text {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.reveal {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.reveal.delay-1 { transition-delay: .12s; }
+.reveal.delay-2 { transition-delay: .24s; }
+.reveal.delay-3 { transition-delay: .36s; }
+.reveal.delay-4 { transition-delay: .48s; }
+
+body.reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity .8s ease,
+    transform .8s ease;
+}
+
+body.reveal-ready .reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+
+  body.reveal-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* COVER */
-#cover {
-  min-height:100svh;
-  padding:45px 22px;
-  background:
-    linear-gradient(180deg,rgba(8,15,27,.38),rgba(8,15,27,.72)),
-    url("cover.jpg") center/cover no-repeat;
-}
 
-#cover::after {
-  content:"";
-  position:absolute;
-  inset:12px;
-  border:1px solid rgba(214,189,145,.48);
-  pointer-events:none;
-  z-index:2;
+.cover {
+  min-height: 100svh;
+  padding: 45px 7%;
+  background:
+    linear-gradient(rgba(7,15,27,.48), rgba(7,15,27,.78)),
+    url("cover.jpg") center/cover no-repeat;
+  text-align: center;
 }
 
 .cover-content {
-  position:relative;
-  z-index:3;
-  width:min(100%,520px);
-  text-align:center;
+  width: 100%;
+  max-width: 850px;
+  position: relative;
+  z-index: 2;
 }
 
-.cover-kicker {
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:4px;
-  text-transform:uppercase;
-  margin-bottom:23px;
+.cover-top {
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
 }
 
-.arch-frame {
-  width:min(69vw,265px);
-  height:min(88vw,345px);
-  margin:0 auto 27px;
-  padding:7px;
-  overflow:hidden;
-  border:1px solid rgba(232,213,177,.85);
-  border-radius:150px 150px 3px 3px;
-  background:rgba(255,255,255,.07);
-  box-shadow:0 18px 55px rgba(0,0,0,.3);
+.cover-arch {
+  width: min(230px, 65vw);
+  height: 300px;
+  margin: 0 auto 30px;
+  border: 1px solid rgba(232,212,169,.8);
+  border-radius: 120px 120px 8px 8px;
+  padding: 7px;
+  overflow: hidden;
+  background: rgba(255,255,255,.08);
 }
 
-.arch-frame img {
-  width:100%;
-  height:100%;
-  display:block;
-  object-fit:cover;
-  object-position:center;
-  border-radius:145px 145px 2px 2px;
+.cover-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 115px 115px 4px 4px;
 }
 
-.cover-names {
-  font-family:var(--display);
-  font-size:clamp(48px,13vw,76px);
-  font-style:italic;
-  font-weight:700;
-  letter-spacing:-2px;
-  line-height:.98;
-  margin:0;
-  text-shadow:0 4px 22px rgba(0,0,0,.32);
+.cover-small {
+  color: var(--ivory);
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
 }
 
-.cover-amp {
-  font-family:var(--serif);
-  color:var(--gold);
-  font-size:34px;
-  font-style:italic;
-  line-height:1.25;
+.cover h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(42px, 9vw, 82px);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.05;
+  color: var(--white);
 }
 
 .cover-date {
-  color:rgba(255,255,255,.88);
-  font-size:9px;
-  letter-spacing:3px;
-  margin:22px 0 27px;
+  color: var(--gold-light);
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-top: 25px;
+}
+
+.guest-box {
+  margin: 38px auto 0;
+}
+
+.guest-box p {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.guest-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: var(--white);
+  margin-bottom: 20px;
 }
 
 .open-btn {
-  color:var(--white);
-  background:rgba(12,22,38,.2);
-  border:1px solid var(--gold);
-  padding:14px 28px;
-  font-size:9px;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  transition:.3s ease;
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  background: rgba(9,19,33,.55);
+  padding: 13px 30px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .3s ease;
 }
 
 .open-btn:hover {
-  color:var(--navy);
-  background:var(--gold);
-}
-
-.guest-label {
-  color:rgba(255,255,255,.85);
-  font-family:var(--serif);
-  font-size:17px;
-  font-style:italic;
-  margin-top:20px;
+  background: var(--gold);
+  color: var(--navy-deep);
 }
 
 /* BISMILLAH */
-#bismillah {
-  background:
-    radial-gradient(ellipse at 50% 10%,rgba(72,94,126,.25),transparent 55%),
-    linear-gradient(145deg,#0a1425,#1b2c47 52%,#0d192b);
+
+.bismillah {
+  text-align: center;
 }
 
 .arabic {
-  direction:rtl;
-  font-family:var(--serif);
-  font-size:clamp(34px,9vw,55px);
-  color:var(--gold);
-  margin-bottom:34px;
+  font-size: clamp(30px, 6vw, 48px);
+  color: var(--gold-light);
+  line-height: 1.8;
+  margin-bottom: 35px;
 }
 
-.verse {
-  max-width:560px;
-  margin:auto;
-  font-family:var(--serif);
-  font-size:clamp(20px,5vw,25px);
-  font-style:italic;
-  line-height:1.7;
+.bismillah .translation {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  color: var(--white);
+  line-height: 1.7;
+  max-width: 700px;
+  margin: auto;
 }
 
-.verse-ref {
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:2px;
-  margin-top:22px;
+.bismillah .source {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 25px;
+  text-transform: uppercase;
 }
 
 /* THE COUPLE */
-#couple {
-  background-image:url("cover3.jpg");
-  background-position:center;
+
+.couple {
+  background:
+    linear-gradient(rgba(8,17,30,.72), rgba(8,17,30,.82)),
+    url("cover3.jpg") center/cover no-repeat;
+  text-align: center;
 }
 
-#couple::before {
-  background:linear-gradient(
-    180deg,
-    rgba(8,15,27,.58),
-    rgba(8,15,27,.8)
-  );
+.couple-intro {
+  color: var(--muted);
+  max-width: 620px;
+  margin: 20px auto 45px;
+  font-size: 13px;
+  line-height: 2;
 }
 
-.couple-names {
-  max-width:620px;
-  margin:14px auto 0;
-  padding:0 5px;
-  color:var(--white);
-  font-family:var(--serif);
-  font-size:clamp(27px,6.8vw,43px);
-  font-weight:500;
-  line-height:1.25;
-  letter-spacing:.1px;
-  text-align:center;
-  text-wrap:balance;
+.couple-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
 }
 
-.couple-degree {
-  display:inline;
-  white-space:nowrap;
-  font-family:var(--serif);
-  font-size:.88em;
-  font-weight:500;
-  font-style:italic;
-  color:var(--white);
-  letter-spacing:.2px;
+.person {
+  text-align: center;
 }
 
-.parents {
-  color:rgba(255,255,255,.82);
-  font-family:var(--serif);
-  font-size:17px;
-  line-height:1.65;
-  margin-top:15px;
+.person h3 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(23px, 4vw, 36px);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--white);
 }
 
-.couple-divider {
-  width:45px;
-  height:1px;
-  margin:27px auto;
-  background:rgba(214,189,145,.75);
+.person .degree {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--white);
 }
 
-.couple-amp {
-  font-family:var(--serif);
-  color:var(--gold);
-  font-size:34px;
-  font-style:italic;
-  margin:23px 0;
+.person .parents {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 15px;
+}
+
+.couple-ampersand {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  margin: 25px 0;
 }
 
 /* A CELEBRATION */
-#celebration {
-  background-image:url("cover.jpg");
-  background-position:center;
-}
 
-.invitation-text {
-  max-width:570px;
-  margin:auto;
-  font-family:var(--serif);
-  font-size:clamp(21px,5vw,25px);
-  font-style:italic;
-  line-height:1.7;
-}
-
-/* THE CELEBRATION */
-#event { background-image:url("Foto6.jpg"); }
-
-.event-card {
-  max-width:460px;
-  margin:25px auto;
-  padding:30px 20px;
-  border:1px solid rgba(214,189,145,.55);
-  background:rgba(12,23,39,.58);
-  backdrop-filter:blur(9px);
-  box-shadow:0 18px 50px rgba(0,0,0,.13);
-}
-
-.event-label {
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  margin-bottom:9px;
-}
-
-.event-value {
-  font-family:var(--serif);
-  font-size:25px;
-  line-height:1.4;
-}
-
-/* COUNTDOWN */
-#countdown { background-image:url("Foto7.jpg"); }
-
-.countdown-grid {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:9px;
-  max-width:460px;
-  margin:35px auto 0;
-}
-
-.time-box {
-  padding:17px 4px;
-  border:1px solid rgba(214,189,145,.6);
-  background:rgba(9,18,31,.55);
-  backdrop-filter:blur(5px);
-}
-
-.time-number {
-  color:var(--gold);
-  font-family:var(--display);
-  font-size:clamp(26px,7vw,42px);
-  font-weight:500;
-}
-
-.time-label {
-  margin-top:7px;
-  font-size:8px;
-  letter-spacing:1.2px;
-  text-transform:uppercase;
-}
-
-/* GALLERY */
-#gallery {
+.celebration-intro {
   background:
-    radial-gradient(ellipse at 50% 0%,rgba(71,91,119,.25),transparent 52%),
-    linear-gradient(145deg,#111e32,#26364d 55%,#101b2e);
+    linear-gradient(rgba(8,17,30,.72), rgba(8,17,30,.83)),
+    url("cover.jpg") center/cover no-repeat;
+  text-align: center;
 }
 
-.gallery-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:13px;
-  max-width:570px;
-  margin:32px auto 0;
+.celebration-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(22px, 4vw, 34px);
+  color: var(--white);
+  line-height: 1.7;
+  max-width: 750px;
+  margin: 30px auto;
+  font-style: italic;
 }
 
-.gallery-item {
-  position:relative;
-  aspect-ratio:4 / 5;
-  padding:6px;
-  overflow:hidden;
-  border:1px solid rgba(214,189,145,.58);
-  background:rgba(255,255,255,.045);
-  box-shadow:0 12px 30px rgba(0,0,0,.2);
+.celebration-sign {
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
 }
 
-.gallery-item::after {
-  content:"";
-  position:absolute;
-  inset:6px;
-  border:1px solid rgba(255,255,255,.15);
-  pointer-events:none;
-}
+@media(max-width:650px) {
+  section {
+    padding: 85px 7%;
+  }
 
-.gallery-item img {
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transition:transform .8s ease;
-}
+  .cover-arch {
+    height: 260px;
+  }
 
-.gallery-item:hover img { transform:scale(1.045); }
+  .couple-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 
-.gallery-caption {
-  margin-top:20px;
-  color:var(--gold);
-  font-family:var(--serif);
-  font-size:17px;
-  font-style:italic;
-  letter-spacing:.5px;
-}
-
-/* LOCATION */
-#location {
-  background:
-    radial-gradient(ellipse at 50% 0%,rgba(74,99,132,.24),transparent 50%),
-    linear-gradient(145deg,#101b2d,#1d304b,#101a2b);
-}
-
-.location-card {
-  max-width:500px;
-  margin:25px auto;
-  padding:30px 22px;
-  border:1px solid rgba(214,189,145,.55);
-  background:rgba(255,255,255,.035);
-  box-shadow:0 15px 40px rgba(0,0,0,.12);
-}
-
-.map-btn,.submit-btn,.copy-btn {
-  display:inline-block;
-  padding:13px 22px;
-  border:1px solid var(--gold);
-  color:var(--white);
-  background:transparent;
-  text-decoration:none;
-  font-size:9px;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  transition:.3s ease;
-}
-
-.map-btn:hover,.submit-btn:hover,.copy-btn:hover {
-  color:var(--navy);
-  background:var(--gold);
-}
-
-.map-frame {
-  display:block;
-  width:100%;
-  height:230px;
-  margin-top:20px;
-  border:1px solid rgba(214,189,145,.38);
-  filter:grayscale(25%);
-}
-
-/* RSVP */
-#rsvp { background-image:url("Foto8.jpg"); }
-
-.rsvp-panel {
-  max-width:520px;
-  margin:auto;
-  padding:25px 19px;
-  border:1px solid rgba(214,189,145,.55);
-  background:rgba(10,19,33,.8);
-  backdrop-filter:blur(9px);
-  text-align:left;
-}
-
-.field { margin-bottom:16px; }
-
-.field label {
-  display:block;
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  margin-bottom:8px;
-}
-
-.field input,.field select,.field textarea {
-  width:100%;
-  padding:13px;
-  color:white;
-  background:rgba(255,255,255,.08);
-  border:1px solid rgba(255,255,255,.22);
-  border-radius:0;
-  outline:none;
-  font-size:13px;
-}
-
-.field input:focus,.field select:focus,.field textarea:focus {
-  border-color:var(--gold);
-}
-
-.field select option { color:#17243a; }
-.field textarea { min-height:90px; resize:vertical; }
-
-.submit-btn {
-  width:100%;
-  text-align:center;
-}
-
-.submit-btn:disabled {
-  opacity:.55;
-  cursor:wait;
-}
-
-.form-status {
-  min-height:18px;
-  margin-top:13px;
-  color:var(--gold);
-  font-size:11px;
-  line-height:1.6;
-  text-align:center;
-}
-
-.guestbook {
-  max-width:520px;
-  margin:30px auto 0;
-  text-align:left;
-}
-
-.guestbook-title {
-  margin-bottom:16px;
-  font-family:var(--serif);
-  font-size:29px;
-  font-style:italic;
-  text-align:center;
-}
-
-.wish-item {
-  margin:10px 0;
-  padding:15px 16px;
-  border-left:1px solid var(--gold);
-  background:rgba(10,19,33,.68);
-}
-
-.wish-name {
-  color:var(--gold);
-  font-size:10px;
-  letter-spacing:1px;
-  margin-bottom:6px;
-}
-
-.wish-message {
-  color:rgba(255,255,255,.9);
-  font-family:var(--serif);
-  font-size:18px;
-  line-height:1.5;
-  overflow-wrap:anywhere;
-}
-
-.wish-empty {
-  color:rgba(255,255,255,.7);
-  font-size:11px;
-  text-align:center;
-}
-
-/* WEDDING GIFT */
-#gift {
-  background:
-    radial-gradient(ellipse at 50% 0%,rgba(214,189,145,.11),transparent 52%),
-    linear-gradient(145deg,#0d192b,#20334f,#111c2f);
-}
-
-.gift-card {
-  max-width:420px;
-  margin:25px auto;
-  padding:29px 20px;
-  border:1px solid rgba(214,189,145,.6);
-  background:rgba(255,255,255,.045);
-  box-shadow:0 16px 45px rgba(0,0,0,.14);
-}
-
-.bank-name {
-  color:var(--gold);
-  font-family:var(--display);
-  font-size:38px;
-  font-weight:500;
-  font-style:italic;
-}
-
-.account-number {
-  margin:15px 0 8px;
-  font-size:21px;
-  letter-spacing:2px;
-}
-
-.account-owner {
-  color:var(--muted);
-  font-size:10px;
-  letter-spacing:.8px;
-}
-
-/* CLOSING */
-#closing {
-  min-height:78svh;
-  background:
-    radial-gradient(ellipse at 50% 0%,rgba(214,189,145,.13),transparent 55%),
-    radial-gradient(ellipse at 85% 90%,rgba(72,95,128,.17),transparent 45%),
-    linear-gradient(145deg,#101b2d,#1b2c46,#0c1728);
-}
-
-.closing-names {
-  color:var(--gold);
-  font-family:var(--display);
-  font-size:clamp(42px,11vw,68px);
-  font-weight:500;
-  letter-spacing:-1px;
-  line-height:1.1;
-}
-
-.footer-note {
-  margin-top:40px;
-  color:rgba(255,255,255,.55);
-  font-size:9px;
-  letter-spacing:2px;
-}
-
-/* SCROLL REVEAL */
-.reveal {
-  opacity:0;
-  transform:translateY(25px);
-  transition:
-    opacity .85s ease,
-    transform .85s cubic-bezier(.2,.7,.2,1);
-}
-
-.reveal.visible {
-  opacity:1;
-  transform:translateY(0);
-}
-
-.reveal.delay-1 { transition-delay:.12s; }
-.reveal.delay-2 { transition-delay:.24s; }
-.reveal.delay-3 { transition-delay:.36s; }
-
-@media (min-width:700px) {
-  section { padding:110px 45px; }
-  .arch-frame { width:250px; height:330px; }
-}
-
-@media (max-width:360px) {
-  .countdown-grid { gap:5px; }
-  .time-box { padding:13px 2px; }
-  .time-label { font-size:7px; letter-spacing:.7px; }
-  .couple-names { font-size:25px; }
-}
-
-@media (prefers-reduced-motion:reduce) {
-  html { scroll-behavior:auto; }
-  .reveal {
-    opacity:1;
-    transform:none;
-    transition:none;
+  .couple-ampersand {
+    margin: -5px 0;
   }
 }
 </style>
@@ -707,237 +412,520 @@ section {
 <body>
 
 <!-- COVER -->
-<section id="cover">
+<section class="cover" id="cover">
   <div class="cover-content">
-    <div class="cover-kicker reveal">The Wedding of</div>
+    <div class="cover-top reveal">
+      THE BEGINNING OF FOREVER
+    </div>
 
-    <div class="arch-frame reveal delay-1">
+    <div class="cover-arch reveal delay-1">
       <img src="cover5.jpg" alt="Rasyid and Selfia">
     </div>
 
-    <h1 class="cover-names reveal delay-2">Rasyid</h1>
-    <div class="cover-amp reveal delay-2">&amp;</div>
-    <h1 class="cover-names reveal delay-3">Selfia</h1>
+    <p class="cover-small reveal delay-2">
+      The Wedding of
+    </p>
 
-    <div class="cover-date reveal delay-3">
-      SUNDAY · 24 JANUARY 2027
+    <h1 class="reveal delay-3">
+      Rasyid &amp; Selfia
+    </h1>
+
+    <p class="cover-date reveal delay-4">
+      24 . 01 . 2027
+    </p>
+
+    <div class="guest-box reveal delay-4">
+      <p>DEAR</p>
+      <div class="guest-name" id="guestName">
+        Our Beloved Guest
+      </div>
+
+      <button class="open-btn" onclick="openInvitation()">
+        Open Invitation
+      </button>
     </div>
-
-    <button class="open-btn reveal delay-3" onclick="openInvitation()">
-      Open Invitation
-    </button>
-
-    <div id="guest-label" class="guest-label reveal"></div>
   </div>
 </section>
 
 <!-- 01 BISMILLAH -->
-<section id="bismillah">
+<section class="bismillah navy-bg" id="bismillah">
   <div class="section-inner">
-    <div class="eyebrow reveal">01 — Bismillah</div>
+    <p class="eyebrow reveal">01 — A Blessed Beginning</p>
 
-    <div class="arabic reveal delay-1">
+    <h2 class="section-title reveal delay-1">
+      Bismillahirrahmanirrahim
+    </h2>
+
+    <div class="gold-line reveal delay-2"></div>
+
+    <div class="arabic reveal delay-2">
       بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
     </div>
 
-    <div class="verse reveal delay-2">
-      “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya.”
-    </div>
+    <p class="translation reveal delay-3">
+      Dengan menyebut nama Allah Yang Maha Pengasih
+      lagi Maha Penyayang.
+    </p>
 
-    <div class="verse-ref reveal delay-3">QS. AR-RUM: 21</div>
+    <p class="source reveal delay-4">
+      In the name of Allah, the Most Gracious, the Most Merciful
+    </p>
   </div>
 </section>
 
 <!-- 02 THE COUPLE -->
-<section id="couple" class="photo-bg">
+<section class="couple photo-bg" id="couple">
   <div class="section-inner">
-    <div class="eyebrow reveal">02 — The Couple</div>
+    <p class="eyebrow reveal">02 — The Couple</p>
 
-    <h2 class="couple-names reveal delay-1">
-      Rasyid Imam Ghani Damanik,<span class="couple-degree"> S.Kom</span>
+    <h2 class="section-title reveal delay-1">
+      Two Souls, One Story
     </h2>
 
-    <div class="parents reveal delay-2">
-      Son of<br>
-      <strong>Q. Damanik &amp; Ika Wahyuningsih</strong>
-    </div>
+    <div class="gold-line reveal delay-2"></div>
 
-    <div class="couple-divider reveal delay-2"></div>
-    <div class="couple-amp reveal delay-2">&amp;</div>
+    <p class="couple-intro reveal delay-2">
+      At the perfect time, in the most beautiful way,
+      two hearts are brought together to begin a new chapter.
+      With gratitude and love, we invite you to celebrate
+      the union of:
+    </p>
 
-    <h2 class="couple-names reveal delay-3">
-      Selfia Ningsih,<span class="couple-degree"> S.Kom</span>
-    </h2>
+    <div class="couple-grid">
+      <div class="person reveal delay-3">
+        <h3>
+          Rasyid Imam Ghani Damanik,
+          <span class="degree">S.Kom</span>
+        </h3>
 
-    <div class="parents reveal delay-3">
-      Daughter of<br>
-      <strong>Bahri &amp; Samsiah Hutagaol</strong>
+        <p class="parents">
+          Putra dari<br>
+          Bapak Q. Damanik<br>
+          &amp; Ibu Ika Wahyuningsih
+        </p>
+      </div>
+
+      <div class="person reveal delay-4">
+        <h3>
+          Selfia Ningsih,
+          <span class="degree">S.Kom</span>
+        </h3>
+
+        <p class="parents">
+          Putri dari<br>
+          Bapak Bahri<br>
+          &amp; Ibu Samsiah Hutagaol
+        </p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- 03 A CELEBRATION -->
-<section id="celebration" class="photo-bg">
+<section class="celebration-intro photo-bg" id="celebration-intro">
   <div class="section-inner">
-    <div class="eyebrow reveal">03 — A Celebration</div>
+    <p class="eyebrow reveal">03 — A Celebration</p>
 
     <h2 class="section-title reveal delay-1">
-      A day to remember,<br>a love to celebrate.
+      A New Chapter Begins
     </h2>
 
-    <div class="rule reveal delay-2"></div>
+    <div class="gold-line reveal delay-2"></div>
 
-    <p class="invitation-text reveal delay-2">
-      With joyful hearts, we invite you to be part of a beautiful beginning as we celebrate the union of two souls and two families.
+    <p class="celebration-quote reveal delay-3">
+      “Two hearts, one promise, and a lifetime
+      of beautiful moments waiting to unfold.”
+    </p>
+
+    <p class="section-text reveal delay-4">
+      Dengan penuh rasa syukur, kami bermaksud mengundang
+      Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa
+      restu pada hari bahagia kami.
+    </p>
+
+    <div class="gold-line reveal delay-4"></div>
+
+    <p class="celebration-sign reveal delay-4">
+      With love, Rasyid &amp; Selfia
     </p>
   </div>
 </section>
 
 <!-- 04 THE CELEBRATION -->
-<section id="event" class="photo-bg">
+<section class="photo-bg" id="the-celebration"
+style="background-image:url('Foto6.jpg');">
   <div class="section-inner">
-    <div class="eyebrow reveal">04 — The Celebration</div>
-    <h2 class="section-title reveal delay-1">Wedding Reception</h2>
+    <p class="eyebrow reveal">04 — The Celebration</p>
 
-    <div class="event-card reveal delay-2">
-      <div class="event-label">Day &amp; Date</div>
-      <div class="event-value">Sunday,<br>24 January 2027</div>
+    <h2 class="section-title reveal delay-1">
+      Save the Date
+    </h2>
+
+    <div class="gold-line reveal delay-2"></div>
+
+    <p class="section-text reveal delay-2">
+      A day filled with love, happiness, and meaningful moments.
+      It would mean so much to have you with us.
+    </p>
+
+    <div class="event-card reveal delay-3">
+      <p class="eyebrow">WEDDING RECEPTION</p>
+
+      <h3>Sunday</h3>
+
+      <div class="event-date">24 January 2027</div>
 
       <div class="gold-line"></div>
 
-      <div class="event-label">Time</div>
-      <div class="event-value">09.00 WIB — Until Finished</div>
+      <p class="event-detail">
+        09:00 WIB — Until Finished
+      </p>
 
-      <div class="gold-line"></div>
+      <p class="event-detail">
+        Kediaman Pengantin Pria
+      </p>
 
-      <div class="event-label">Venue</div>
-      <div class="event-value">Kediaman Pengantin Pria</div>
+      <p class="event-address">
+        Jalan Jawa No. 55A, Kel. Bantan,<br>
+        Kec. Siantar Barat, Pematangsiantar,<br>
+        Sumatera Utara
+      </p>
     </div>
   </div>
 </section>
 
 <!-- 05 THE COUNTDOWN -->
-<section id="countdown" class="photo-bg">
+<section class="photo-bg" id="countdown"
+style="background-image:url('Foto7.jpg');">
   <div class="section-inner">
-    <div class="eyebrow reveal">05 — The Countdown</div>
-    <h2 class="section-title reveal delay-1">Counting the days</h2>
-    <p class="body-copy reveal delay-2">
-      Until our special day begins.
+    <p class="eyebrow reveal">05 — The Countdown</p>
+
+    <h2 class="section-title reveal delay-1">
+      Counting the Moments
+    </h2>
+
+    <div class="gold-line reveal delay-2"></div>
+
+    <p class="section-text reveal delay-2">
+      The day we have been waiting for is getting closer.
+      Let the countdown begin.
     </p>
 
     <div class="countdown-grid reveal delay-3">
-      <div class="time-box">
-        <div class="time-number" id="days">00</div>
-        <div class="time-label">Days</div>
+      <div class="count-box">
+        <span id="days">00</span>
+        <small>Days</small>
       </div>
-      <div class="time-box">
-        <div class="time-number" id="hours">00</div>
-        <div class="time-label">Hours</div>
+
+      <div class="count-box">
+        <span id="hours">00</span>
+        <small>Hours</small>
       </div>
-      <div class="time-box">
-        <div class="time-number" id="minutes">00</div>
-        <div class="time-label">Minutes</div>
+
+      <div class="count-box">
+        <span id="minutes">00</span>
+        <small>Minutes</small>
       </div>
-      <div class="time-box">
-        <div class="time-number" id="seconds">00</div>
-        <div class="time-label">Seconds</div>
+
+      <div class="count-box">
+        <span id="seconds">00</span>
+        <small>Seconds</small>
       </div>
     </div>
+
+    <p class="countdown-note reveal delay-4">
+      Until our special day
+    </p>
   </div>
 </section>
 
 <!-- 06 OUR GALLERY -->
-<section id="gallery">
+<section class="navy-bg" id="gallery">
   <div class="section-inner">
-    <div class="eyebrow reveal">06 — Our Gallery</div>
-    <h2 class="section-title reveal delay-1">a glimpse of us</h2>
-    <p class="body-copy reveal delay-2">
-      A few moments, forever cherished.
+    <p class="eyebrow reveal">06 — Our Gallery</p>
+
+    <h2 class="section-title reveal delay-1">
+      Captured Moments
+    </h2>
+
+    <div class="gold-line reveal delay-2"></div>
+
+    <p class="section-text reveal delay-2">
+      A glimpse of the moments we hold dear,
+      and the memories that make this journey special.
     </p>
 
     <div class="gallery-grid">
       <div class="gallery-item reveal delay-1">
-        <img src="Foto1.jpg" alt="Our gallery photograph 1" loading="lazy">
+        <img src="Foto1.jpg" alt="Wedding gallery photo 1">
       </div>
-      <div class="gallery-item reveal delay-2">
-        <img src="Foto2.jpg" alt="Our gallery photograph 2" loading="lazy">
-      </div>
-      <div class="gallery-item reveal delay-2">
-        <img src="Foto3.jpg" alt="Our gallery photograph 3" loading="lazy">
-      </div>
-      <div class="gallery-item reveal delay-3">
-        <img src="Foto4.jpg" alt="Our gallery photograph 4" loading="lazy">
-      </div>
-    </div>
 
-    <div class="gallery-caption reveal delay-3">
-      Together, in every little moment.
+      <div class="gallery-item reveal delay-2">
+        <img src="Foto2.jpg" alt="Wedding gallery photo 2">
+      </div>
+
+      <div class="gallery-item reveal delay-3">
+        <img src="Foto3.jpg" alt="Wedding gallery photo 3">
+      </div>
+
+      <div class="gallery-item reveal delay-4">
+        <img src="Foto4.jpg" alt="Wedding gallery photo 4">
+      </div>
     </div>
   </div>
 </section>
 
 <!-- 07 THE LOCATION -->
-<section id="location">
+<section class="navy-bg" id="location">
   <div class="section-inner">
-    <div class="eyebrow reveal">07 — The Location</div>
-    <h2 class="section-title reveal delay-1">Find your way</h2>
+    <p class="eyebrow reveal">07 — The Location</p>
 
-    <div class="location-card reveal delay-2">
-      <div class="event-label">Wedding Venue</div>
-      <div class="event-value">Kediaman Pengantin Pria</div>
+    <h2 class="section-title reveal delay-1">
+      Find Your Way
+    </h2>
 
-      <div class="rule"></div>
+    <div class="gold-line reveal delay-2"></div>
 
-      <p class="body-copy">
+    <p class="section-text reveal delay-2">
+      We would be delighted to welcome you.
+      Please find the location of our celebration below.
+    </p>
+
+    <div class="location-card reveal delay-3">
+      <div class="location-icon">✦</div>
+
+      <h3>Kediaman Pengantin Pria</h3>
+
+      <p>
         Jalan Jawa No. 55A, Kel. Bantan,<br>
         Kec. Siantar Barat, Pematangsiantar,<br>
-        Sumatera Utara.
+        Sumatera Utara
       </p>
 
-      <a class="map-btn"
-         href="https://maps.app.goo.gl/gwXqthEL8Rf7BUnX8"
-         target="_blank" rel="noopener">
+      <a
+        class="location-btn"
+        href="https://maps.app.goo.gl/gwXqthEL8Rf7BUnX8"
+        target="_blank"
+        rel="noopener">
         Open Google Maps
       </a>
     </div>
-
-    <iframe
-      class="map-frame reveal delay-3"
-      src="https://maps.google.com/maps?q=Jalan%20Jawa%20No.%2055A%2C%20Bantan%2C%20Siantar%20Barat%2C%20Pematangsiantar&t=&z=15&ie=UTF8&iwloc=&output=embed"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"
-      title="Wedding location map">
-    </iframe>
   </div>
 </section>
 
-<!-- 08 RSVP -->
-<section id="rsvp" class="photo-bg">
-  <div class="section-inner">
-    <div class="eyebrow reveal">08 — RSVP</div>
-    <h2 class="section-title reveal delay-1">Kindly Respond</h2>
-    <p class="body-copy reveal delay-2">
-      Your presence would mean so much to us.
-    </p>
+  
+/* RSVP */
+.rsvp-form {
+  max-width: 570px;
+  margin: 40px auto;
+  padding: 30px;
+  border: 1px solid rgba(201,170,112,.55);
+  background: rgba(9,19,33,.72);
+}
 
-    <form class="rsvp-panel reveal delay-3" id="rsvpForm">
-      <div class="field">
-        <label for="nama">Your Name</label>
-        <input id="nama" name="nama" type="text"
-               placeholder="Enter your name" required>
-      </div>
+.rsvp-form label {
+  display: block;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 18px 0 9px;
+}
 
-      <div class="field">
-        <label for="kehadiran">Will you attend?</label>
-        <select id="kehadiran" name="kehadiran" required>
-          <option value="Hadir">Joyfully Accept</option>
-          <option value="Tidak Hadir">Regretfully Decline</option>
-        </select>
-      </div>
+.rsvp-form input,
+.rsvp-form select,
+.rsvp-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid rgba(232,212,169,.35);
+  background: rgba(255,255,255,.06);
+  color: var(--white);
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  border-radius: 0;
+}
 
-      <div class="field">
-        <label for="jumlahTamu">Number of Guests</label>
-        <select id="jumlahTamu" name="jumlahTamu">
-          <option value="1">1 Guest</option>
-          <option value="2">2 Guests</option>
-          <option value="3">3 Guests</opti
+.rsvp-form select option {
+  background: var(--navy);
+  color: white;
+}
+
+.rsvp-form textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.submit-btn,
+.copy-btn {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background: var(--gold);
+  color: var(--navy-deep);
+  border: 1px solid var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: .6;
+}
+
+.form-status,
+.copy-status {
+  color: var(--gold-light);
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* GUESTBOOK */
+.guestbook {
+  max-width: 570px;
+  margin: 55px auto 0;
+  text-align: center;
+}
+
+.guestbook h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.guestbook-intro {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 10px 0 25px;
+}
+
+.guestbook-entry {
+  text-align: left;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-left: 1px solid var(--gold);
+  background: rgba(255,255,255,.05);
+}
+
+.guestbook-entry strong {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  color: var(--gold-light);
+}
+
+.guestbook-entry p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.guestbook-loading {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* WEDDING GIFT */
+.gift-card {
+  max-width: 480px;
+  margin: 40px auto 0;
+  padding: 40px 25px;
+  text-align: center;
+  border: 1px solid rgba(201,170,112,.65);
+  background:
+    radial-gradient(ellipse at top, rgba(201,170,112,.13), transparent 60%),
+    linear-gradient(145deg, #1b2d47, #091321);
+}
+
+.gift-decoration {
+  font-size: 25px;
+  color: var(--gold);
+  margin-bottom: 22px;
+}
+
+.bank-name {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--gold-light);
+}
+
+.account-number {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(27px, 6vw, 38px);
+  letter-spacing: 2px;
+  color: var(--white);
+  margin: 22px 0 12px;
+}
+
+.account-holder {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* CLOSING */
+.closing {
+  min-height: 90vh;
+  text-align: center;
+}
+
+.closing-message {
+  max-width: 600px;
+  margin: 30px auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.closing-thanks {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-style: italic;
+  color: var(--gold-light);
+  margin-top: 40px;
+}
+
+.closing-names {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(35px, 7vw, 60px);
+  color: var(--white);
+  margin-top: 15px;
+}
+
+.closing-names span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.closing-date {
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-top: 20px;
+}
+
+/* BACK TO TOP */
+.top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--gold);
+  background: rgba(9,19,33,.9);
+  color: var(--gold-light);
+  font-size: 22px;
+  z-index: 99;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s ease;
+}
+
+.top-btn.show {
+  opacity: 1;
+  visibility: visible;
+}
+ 
